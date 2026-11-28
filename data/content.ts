@@ -174,13 +174,13 @@ export const experiencePhotos: readonly ExperiencePhoto[] = [
     alt: "WGiCS logo.",
     width: 1600,
     height: 1600,
-  }
+  },
   {
     src: "/experience/curiousCardinalsLogo.jpg",
     alt: "Curious Cardinals logo.",
     width: 1600,
     height: 1600,
-  }
+  },
   {
     src: "/experience/hillmanLogo.jpg",
     alt: "Hillman Cancer Center logo.",
