@@ -117,7 +117,7 @@ export const experience = {
       org: "Pittsburgh Pirates",
       role: "Enterprise Systems Intern",
       when: "May 2026 to August 2026 | Pittsburgh, PA",
-      body: "Built internal tools with OpenAI Codex and the MLB API to cut cross-department admin. With Business Intelligence, modeled the return on AI workflow automation so leadership could decide where to spend.",
+      body: "Engineered custom internal tools utilizing OpenAI Codex and MLB REST APIs to optimize cross-departmental operations and reduce administrative bottlenecks. With Business Intelligence, built ROI evaluation models for AI workflow automation.",
     },
     {
       org: "Student Technology Collaborative",
@@ -129,7 +129,7 @@ export const experience = {
       org: "Curious Cardinals",
       role: "Product Management Mentor",
       when: "July 2026 to present | remote",
-      body: "Guide student founders from product strategy to a working MVP, using Claude, OpenAI, and fast prototyping.",
+      body: "Guide student founders from product strategy to a working MVP, using AI, and fast prototyping.",
     },
     {
       org: "Women and Gender Minorities in CS",
@@ -172,6 +172,18 @@ export const experiencePhotos: readonly ExperiencePhoto[] = [
   {
     src: "/experience/wgicsLogo.jpg",
     alt: "WGiCS logo.",
+    width: 1600,
+    height: 1600,
+  }
+  {
+    src: "/experience/curiousCardinalsLogo.jpg",
+    alt: "Curious Cardinals logo.",
+    width: 1600,
+    height: 1600,
+  }
+  {
+    src: "/experience/hillmanLogo.jpg",
+    alt: "Hillman Cancer Center logo.",
     width: 1600,
     height: 1600,
   }
