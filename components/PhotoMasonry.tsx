@@ -14,7 +14,7 @@ export function PhotoMasonry({ photos, captions = "none", zoom = false }: PhotoM
         <figure
           key={photo.src}
           tabIndex={captions === "hover" ? 0 : undefined}
-          className="photo-card photo-float relative mb-4 inline-block w-full break-inside-avoid rounded-[20px] outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink"
+          className="photo-card relative mb-4 inline-block w-full break-inside-avoid rounded-[20px] outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink"
         >
           <div
             className="relative overflow-hidden rounded-[20px] bg-[#e6e1d9]"

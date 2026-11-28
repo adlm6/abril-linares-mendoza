@@ -84,9 +84,7 @@ export function Hero() {
             priority
             quality={90}
             sizes={`${photo.width}px`}
-            className={
-              fit === "cover" ? "object-cover photo-float-fill" : "object-contain photo-float-fill"
-            }
+            className={fit === "cover" ? "object-cover" : "object-contain"}
             style={{ objectPosition: photo.heroPosition }}
           />
         </motion.div>
