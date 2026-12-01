@@ -268,7 +268,7 @@ export const arrangements: readonly Arrangement[] = [
     note: "Piano arrangement.",
   },
   {
-    title: "The DJ is Crying For Help",
+    title: "The DJ is Crying For Help by AJR",
     youtubeId: "Vljn0dKM4YY",
     note: "Arrangement for Piano and Violin",
   },
