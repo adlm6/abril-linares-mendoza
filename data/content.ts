@@ -159,6 +159,12 @@ export type ExperiencePhoto = {
 // { src: "/experience/example.jpg", alt: "Short description of the photo.", width: 1200, height: 800 },
 export const experiencePhotos: readonly ExperiencePhoto[] = [
   {
+    src: "/experience/curiousCardinalsLogo.jpg",
+    alt: "Curious Cardinals logo.",
+    width: 200,
+    height: 200,
+  },
+  {
     src: "/experience/piratesLogo.jpg",
     alt: "Pirates logo.",
     width: 1024,
@@ -175,12 +181,6 @@ export const experiencePhotos: readonly ExperiencePhoto[] = [
     alt: "WGiCS logo.",
     width: 1042,
     height: 1042,
-  },
-  {
-    src: "/experience/curiousCardinalsLogo.jpg",
-    alt: "Curious Cardinals logo.",
-    width: 200,
-    height: 200,
   },
   {
     src: "/experience/hillmanLogo.jpg",
