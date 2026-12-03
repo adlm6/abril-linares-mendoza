@@ -155,38 +155,39 @@ export type ExperiencePhoto = {
 
 // Prints for the polaroid stack beside the experience timeline.
 // Add a file under public/experience/ and a row here.
-// { src: "/experience/example.jpg", alt: "Short description of the photo.", width: 1600, height: 1600 },
+// width and height are that file's pixel size, so the frame matches the photo.
+// { src: "/experience/example.jpg", alt: "Short description of the photo.", width: 1200, height: 800 },
 export const experiencePhotos: readonly ExperiencePhoto[] = [
   {
     src: "/experience/piratesLogo.jpg",
     alt: "Pirates logo.",
-    width: 1600,
-    height: 1600,
+    width: 1024,
+    height: 576,
   },
   {
     src: "/experience/stcLogo.png",
     alt: "STC logo.",
-    width: 1600,
-    height: 1600,
+    width: 200,
+    height: 200,
   },
   {
     src: "/experience/wgicsLogo.jpg",
     alt: "WGiCS logo.",
-    width: 1600,
-    height: 1600,
+    width: 1042,
+    height: 1042,
   },
   {
     src: "/experience/curiousCardinalsLogo.jpg",
     alt: "Curious Cardinals logo.",
-    width: 1600,
-    height: 1600,
+    width: 200,
+    height: 200,
   },
   {
     src: "/experience/hillmanLogo.jpg",
     alt: "Hillman Cancer Center logo.",
-    width: 1600,
-    height: 1600,
-  }
+    width: 2048,
+    height: 1152,
+  },
 ];
 
 export const resume = {
