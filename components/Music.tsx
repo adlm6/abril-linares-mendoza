@@ -18,7 +18,12 @@ export function Music() {
           <div className="mt-12 flex flex-col gap-16 md:gap-[72px]">
             {sections.map((section) => (
               <section key={section.title}>
-                <h2 className="text-[17px] leading-[1.5] text-ink">{section.title}</h2>
+                <h2
+                  className="display text-[1.75rem] leading-[1.15] text-ink md:text-[2rem]"
+                  style={{ fontWeight: 700 }}
+                >
+                  {section.title}
+                </h2>
                 <ul className="mt-6 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2">
                   {section.videos.map((video) => (
                     <li key={video.youtubeId}>
