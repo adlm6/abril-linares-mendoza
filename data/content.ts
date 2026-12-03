@@ -246,6 +246,11 @@ export type Arrangement = {
   note?: string;
 };
 
+export type MusicSection = {
+  title: string;
+  videos: readonly Arrangement[];
+};
+
 export const music = {
   label: "Music",
   title: "Arrangements and compositions.",
@@ -254,47 +259,62 @@ export const music = {
   channelHref: "https://www.youtube.com/@aydeerisitas",
 } as const;
 
-// Add an arrangement by dropping a YouTube id in this list.
-// { title: "Arrangement title", youtubeId: "yourYouTubeId", note: "Optional note." },
-export const arrangements: readonly Arrangement[] = [
+// A section has a title and a list of videos. Empty sections are not shown.
+// { title: "Section heading", videos: [{ title: "Arrangement title", youtubeId: "yourYouTubeId", note: "Optional note." }] },
+export const musicSections: readonly MusicSection[] = [
   {
-    title: "Dancing In The Flames by The Weeknd",
-    youtubeId: "jOc9py77s2Y",
-    note: "Arrangement for two pianos.",
+    title: "Pop Music",
+    videos: [
+      {
+        title: "Dancing In The Flames by The Weeknd",
+        youtubeId: "jOc9py77s2Y",
+        note: "Arrangement for two pianos.",
+      },
+      {
+        title: "Space Song by Beach House",
+        youtubeId: "zp7QY0WvAkg",
+        note: "Piano arrangement.",
+      },
+      {
+        title: "The DJ is Crying For Help by AJR",
+        youtubeId: "Vljn0dKM4YY",
+        note: "Arrangement for Piano and Violin",
+      },
+      {
+        title: "Boys Don't Cry by The Cure",
+        youtubeId: "JNyMTrP7qwc",
+        note: "Piano arrangement.",
+      },
+    ],
   },
   {
-    title: "Space Song by Beach House",
-    youtubeId: "zp7QY0WvAkg",
-    note: "Piano arrangement.",
+    title: "Marvel Arrangements",
+    videos: [
+      {
+        title: "Thunderbolts* Medley",
+        youtubeId: "ocuV4ykIQyE",
+        note: "Piano medley of the main theme and \"The Attic\"",
+      },
+      {
+        title: "Shang-Chi and the Legend of the Ten Rings: \"Family\"",
+        youtubeId: "3ZwVlLfuA2o",
+        note: "Arrangement for Piano and Harp.",
+      },
+    ],
   },
   {
-    title: "The DJ is Crying For Help by AJR",
-    youtubeId: "Vljn0dKM4YY",
-    note: "Arrangement for Piano and Violin",
-  },
-  {
-    title: "Boys Don't Cry by The Cure",
-    youtubeId: "JNyMTrP7qwc",
-    note: "Piano arrangement.",
-  },
-  {
-    title: "Thunderbolts* Medley",
-    youtubeId: "ocuV4ykIQyE",
-    note: "Piano medley of the main theme and \"The Attic\"",
-  },
-  {
-    title: "Shang-Chi and the Legend of the Ten Rings: \"Family\"",
-    youtubeId: "3ZwVlLfuA2o",
-    note: "Arrangement for Piano and Harp.",
-  },
-  {
-    title: "The Mysterious Benedict Society Main Theme",
-    youtubeId: "qGuhm4RSN-8",
-    note: "Piano arrangement.",
-  },
-  {
-    title: "Luca Medley",
-    youtubeId: "s2gr0IldygE",
-    note: "Piano medley with music by Dan Romer from the movie Luca (from Disney+). The medley contains: \"Meet Luca\", \"Telescope\", \"That's the Dream\", and \"Go Find Out for Me\".",
+    title: "Film and Television",
+    videos: [
+      {
+        title: "The Mysterious Benedict Society Main Theme",
+        youtubeId: "qGuhm4RSN-8",
+        note: "Piano arrangement.",
+      },
+      {
+        title: "Luca Medley",
+        youtubeId: "s2gr0IldygE",
+        note: "Piano medley with music by Dan Romer from the movie Luca (from Disney+). The medley contains: \"Meet Luca\", \"Telescope\", \"That's the Dream\", and \"Go Find Out for Me\".",
+      },
+    ],
   },
 ];
