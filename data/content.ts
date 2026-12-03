@@ -255,7 +255,7 @@ export const music = {
   label: "Music",
   title: "Arrangements and compositions.",
   channelLead: "Music YouTube channel at",
-  channelName: "AyDeeRisitas",
+  channelName: "AyDeeRisitas.",
   channelHref: "https://www.youtube.com/@aydeerisitas",
 } as const;
 
@@ -285,6 +285,11 @@ export const musicSections: readonly MusicSection[] = [
         youtubeId: "JNyMTrP7qwc",
         note: "Piano arrangement.",
       },
+      {
+        title: "Hips Don't Lie by Shakira",
+        youtubeId: "fR5Nik9dV8M",
+        note: "Orchestral arrangement performed by the Yale Davenport Pops Orchestra in Winter 2025 (that's me in the violins!).",
+      }
     ],
   },
   {
